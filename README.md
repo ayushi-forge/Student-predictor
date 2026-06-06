@@ -1,6 +1,5 @@
 <img width="1828" height="607" alt="Screenshot 2026-06-07 003753" src="https://github.com/user-attachments/assets/b6421a0a-8ddd-48e7-94f5-6dc57a7e6572" />
 <img width="1780" height="593" alt="Screenshot 2026-06-07 003813" src="https://github.com/user-attachments/assets/627a300c-eb5b-4d36-8552-4e599fa567f7" />
-<img width="1828" height="607" alt="Screenshot 2026-06-07 003753" src="https://github.com/user-attachments/assets/e99240c6-48bb-4f5a-9795-d2f6698d1598" />
 # Student Performance Predictor
 
 ## Overview
